@@ -1,17 +1,16 @@
-###  Hi there 👋
+## Hi, I'm Shivam
 
-<!--
-**1sh1vam/1sh1vam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Lead full-stack engineer with 6 years building SaaS products, from early-stage MVPs to CRM systems used at large scale. I work across backend services, React front ends and AI features.
 
-Here are some ideas to get you started:
+### Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-- 🔭 I’m currently working on ...
+- **[Voice AI Agent](https://github.com/1sh1vam/voice-ai-agent)**: talk to your documents in real time. LiveKit, FastAPI, React, retrieval-augmented generation.
+- **[AI Mail Assistant](https://github.com/1sh1vam/mail-ai)**: a Gmail client you drive in plain English. React, NestJS, Google Pub/Sub, tool calling.
+
+### Stack
+
+TypeScript, Node.js, NestJS, React, Next.js, Python, FastAPI, MongoDB, PostgreSQL, Elasticsearch, Redis, LangChain, GCP, AWS, Kubernetes, Docker
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/1sh1vam)
